@@ -43,6 +43,7 @@ class GroceryItemRepository implements GroceryItemRepositoryInterface
         $item->update($data);
 
         return $item->refresh();
+        
     }
 
     public function delete(GroceryItem $item): bool
