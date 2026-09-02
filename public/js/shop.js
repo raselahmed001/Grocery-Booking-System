@@ -185,12 +185,26 @@
             catalog = res.data || [];
             renderCatalog(catalog);
         }).fail(function (xhr) {
-            $('#grocery-grid').html($('<p class="form-error">').text(GroceryApp.errorMessage(xhr)));
             if (xhr.status === 401) {
                 GroceryApp.clearSession();
                 window.location.href = window.AppConfig.loginUrl;
+                return;
             }
+
+            if (xhr.status === 403 || GroceryApp.isAdminOnly()) {
+                showAdminBlocked();
+                return;
+            }
+
+            $('#grocery-grid').html($('<p class="form-error">').text(GroceryApp.errorMessage(xhr)));
         });
+    }
+
+    function showAdminBlocked() {
+        $('#admin-blocked-notice').prop('hidden', false);
+        $('#item-search').prop('hidden', true);
+        $('#grocery-grid').empty();
+        $('.cart-panel').prop('hidden', true);
     }
 
     $('#item-search').on('input', function () {
@@ -231,6 +245,11 @@
     });
 
     if (GroceryApp.requireAuth()) {
+        if (GroceryApp.isAdminOnly()) {
+            showAdminBlocked();
+            return;
+        }
+
         renderCart();
         loadItems();
     }

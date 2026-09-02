@@ -37,7 +37,7 @@ return [
         'register_action' => 'Create account',
         'no_account' => 'Need an account?',
         'has_account' => 'Already registered?',
-        'demo_hint' => 'Demo user: user@example.com / password',
+        'demo_hint' => 'Shop login: user@example.com / password. Admin (API only): admin@example.com / password.',
     ],
     'shop' => [
         'title' => 'Available groceries',
@@ -50,6 +50,9 @@ return [
         'unit' => 'Unit',
         'empty' => 'No grocery items are available right now.',
         'search' => 'Search items',
+        'admin_blocked_title' => 'This shop is for customers.',
+        'admin_blocked_text' => 'Admin accounts manage the grocery catalogue through the REST API, not this page. Log out and sign in with the customer demo to browse stock and place orders.',
+        'admin_blocked_hint' => 'Customer login: user@example.com / password',
     ],
     'cart' => [
         'title' => 'Your order',
@@ -78,6 +81,8 @@ return [
         'subtotal' => 'Subtotal',
         'total' => 'Total',
         'confirmed' => 'Confirmed',
+        'admin_blocked_title' => 'Order history is for customers.',
+        'admin_blocked_text' => 'Admin accounts cannot place or view customer orders. Log out and sign in with the customer demo to use this page.',
     ],
     'common' => [
         'loading' => 'Loading…',

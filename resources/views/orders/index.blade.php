@@ -10,6 +10,11 @@
             <p>{{ __('messages.orders.subtitle') }}</p>
         </div>
     </header>
+    <div id="admin-blocked-notice" class="notice-panel" hidden>
+        <strong>{{ __('messages.orders.admin_blocked_title') }}</strong>
+        <p>{{ __('messages.orders.admin_blocked_text') }}</p>
+        <p class="muted">{{ __('messages.shop.admin_blocked_hint') }}</p>
+    </div>
     <div id="order-history">
         <p class="muted">{{ __('messages.common.loading') }}</p>
     </div>

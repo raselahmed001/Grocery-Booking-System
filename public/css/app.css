@@ -204,6 +204,16 @@ a:hover { text-decoration: underline; }
 .muted { color: var(--muted); }
 .form-error { color: var(--danger); font-weight: 600; }
 
+.notice-panel {
+    background: #fff6f0;
+    border: 1px solid #e8cfc0;
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    max-width: 62ch;
+}
+
+.notice-panel p { margin: 8px 0 0; color: var(--muted); }
+
 .shop-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 340px;

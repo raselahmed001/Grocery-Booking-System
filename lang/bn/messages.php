@@ -37,7 +37,7 @@ return [
         'register_action' => 'অ্যাকাউন্ট তৈরি',
         'no_account' => 'অ্যাকাউন্ট নেই?',
         'has_account' => 'আগে থেকেই রেজিস্টার করা?',
-        'demo_hint' => 'ডেমো ইউজার: user@example.com / password',
+        'demo_hint' => 'শপ লগইন: user@example.com / password। অ্যাডমিন (শুধু API): admin@example.com / password।',
     ],
     'shop' => [
         'title' => 'উপলব্ধ মুদিপণ্য',
@@ -50,6 +50,9 @@ return [
         'unit' => 'একক',
         'empty' => 'এখন কোনো মুদিপণ্য উপলব্ধ নেই।',
         'search' => 'পণ্য খুঁজুন',
+        'admin_blocked_title' => 'এই শপ শুধু গ্রাহকদের জন্য।',
+        'admin_blocked_text' => 'অ্যাডমিন অ্যাকাউন্ট ক্যাটালগ REST API দিয়ে ম্যানেজ করে, এই পেজ দিয়ে নয়। লগআউট করে গ্রাহক ডেমো দিয়ে সাইন ইন করুন — তাহলে স্টক দেখা ও অর্ডার করা যাবে।',
+        'admin_blocked_hint' => 'গ্রাহক লগইন: user@example.com / password',
     ],
     'cart' => [
         'title' => 'আপনার অর্ডার',
@@ -78,6 +81,8 @@ return [
         'subtotal' => 'সাবটোটাল',
         'total' => 'মোট',
         'confirmed' => 'নিশ্চিত',
+        'admin_blocked_title' => 'অর্ডার ইতিহাস শুধু গ্রাহকদের জন্য।',
+        'admin_blocked_text' => 'অ্যাডমিন অ্যাকাউন্ট গ্রাহকের অর্ডার দেখতে বা দিতে পারে না। লগআউট করে গ্রাহক ডেমো দিয়ে সাইন ইন করুন।',
     ],
     'common' => [
         'loading' => 'লোড হচ্ছে…',

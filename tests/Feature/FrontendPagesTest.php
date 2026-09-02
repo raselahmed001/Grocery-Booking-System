@@ -16,8 +16,8 @@ class FrontendPagesTest extends TestCase
 
     public function test_shop_and_auth_pages_render(): void
     {
-        $this->get('/shop')->assertOk();
-        $this->get('/login')->assertOk()->assertSee('email', false);
+        $this->get('/shop')->assertOk()->assertSee('This shop is for customers', false);
+        $this->get('/login')->assertOk()->assertSee('user@example.com', false);
         $this->get('/register')->assertOk();
         $this->get('/orders')->assertOk();
     }

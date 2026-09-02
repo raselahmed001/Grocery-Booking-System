@@ -12,6 +12,11 @@
             </div>
             <input type="search" id="item-search" placeholder="{{ __('messages.shop.search') }}">
         </header>
+        <div id="admin-blocked-notice" class="notice-panel" hidden>
+            <strong>{{ __('messages.shop.admin_blocked_title') }}</strong>
+            <p>{{ __('messages.shop.admin_blocked_text') }}</p>
+            <p class="muted">{{ __('messages.shop.admin_blocked_hint') }}</p>
+        </div>
         <div id="grocery-grid" class="grocery-grid">
             <p class="muted">{{ __('messages.common.loading') }}</p>
         </div>

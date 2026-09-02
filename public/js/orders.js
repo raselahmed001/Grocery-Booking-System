@@ -50,16 +50,33 @@
         return;
     }
 
+    function showAdminBlocked() {
+        $('#admin-blocked-notice').prop('hidden', false);
+        $('#order-history').empty();
+    }
+
+    if (GroceryApp.isAdminOnly()) {
+        showAdminBlocked();
+        return;
+    }
+
     GroceryApp.api({
         url: '/api/orders',
         method: 'GET',
     }).done(function (res) {
         renderOrders(res.data || []);
     }).fail(function (xhr) {
-        $('#order-history').html($('<p class="form-error">').text(GroceryApp.errorMessage(xhr)));
         if (xhr.status === 401) {
             GroceryApp.clearSession();
             window.location.href = window.AppConfig.loginUrl;
+            return;
         }
+
+        if (xhr.status === 403 || GroceryApp.isAdminOnly()) {
+            showAdminBlocked();
+            return;
+        }
+
+        $('#order-history').html($('<p class="form-error">').text(GroceryApp.errorMessage(xhr)));
     });
 })(jQuery);

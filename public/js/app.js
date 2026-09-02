@@ -28,6 +28,17 @@
             return Boolean(this.token());
         },
 
+        hasRole(role) {
+            const user = this.user();
+            const roles = user && Array.isArray(user.roles) ? user.roles : [];
+
+            return roles.indexOf(role) !== -1;
+        },
+
+        isAdminOnly() {
+            return this.hasRole('admin') && !this.hasRole('user');
+        },
+
         syncNav() {
             const authed = this.isAuthed();
             $('[data-auth-only]').prop('hidden', !authed);
