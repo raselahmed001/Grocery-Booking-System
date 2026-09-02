@@ -2,7 +2,7 @@
 
 Small Laravel app for a take-home assignment. Admins keep the grocery catalogue and stock up to date. Customers log in, pick several items, place one order, and can look back at their own history.
 
-Stack is PHP / Laravel 13 / MySQL. The shop UI is Blade + jQuery AJAX (no React/Vue). APIs are JWT-protected.
+Stack is PHP / Laravel 13 / MySQL. The shop UI is Blade + jQuery AJAX). APIs are JWT-protected.
 
 ## What you need
 
@@ -11,7 +11,6 @@ Stack is PHP / Laravel 13 / MySQL. The shop UI is Blade + jQuery AJAX (no React/
 - MySQL 8
 - Git
 
-Node is not required for the frontend. jQuery is loaded from a CDN.
 
 ## Setup
 
@@ -209,7 +208,7 @@ The second request waits on the row lock, then sees whatever is left. Stock cann
 
 ## Frontend
 
-Blade pages, jQuery, AJAX. No SPA framework.
+Blade pages, jQuery, AJAX.
 
 | | Route |
 | --- | --- |
